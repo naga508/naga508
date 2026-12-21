@@ -4,9 +4,14 @@
 
 ## Hi, I'm Venkat 👋
 
-I'm an AI/ML Engineer who builds LLM systems that give answers people can check: retrieval-augmented generation that cites its sources, agents that use tools within safe limits, and real-time voice pipelines that start speaking before the model finishes generating.
+I'm an AI/ML Engineer who builds LLM systems that give answers people can check: retrieval-augmented generation that cites its sources, agents that use tools within safe limits, and real-time voice pipelines that start speaking before the model finishes generating. Lately I focus on **evaluation**: measuring what models and agents actually do, not just whether a score went up.
 
 I have an MS in Data Science from Florida State University and I'm based in New York.
+
+### Currently working on
+
+- **Agent behavior evaluation:** measuring how coding agents behave (loops, edits, empty patches, honest reporting) instead of pass rate alone, after finding that pass rate missed a real regression in my own fine-tuned agent.
+- **Gemma 3 from scratch:** a small Gemma 3–style model trained from scratch, used to test how a small change in the pretraining data mix affects what a later fine-tune teaches.
 
 ### What I've built
 
@@ -21,15 +26,18 @@ I have an MS in Data Science from Florida State University and I'm based in New 
 | Project | What it is | Result |
 |---|---|---|
 | [**ConceptProbe**](https://www.kaggle.com/benchmarks/tasks/marneninagavenkat/conceptprobe-boolean-concept-learning/2) | A procedural benchmark that tests whether frontier LLMs learn new concepts or just recall familiar ones | 2,596 model evaluations; found a 0.373 gap between familiar and novel tasks |
+| [**gemma-swe-sft**](https://github.com/naga508/gemma-swe-sft) | LoRA fine-tuning of Gemma 4 E2B into a coding agent: verified synthetic trajectories, QLoRA on a free T4, and a held-out A/B test in the official harness | Negative result, reported honestly: training loss fell 1.19 → 0.49, but patches produced dropped from 13/22 to 4/22 (p ≈ 0.01) |
 | **Kaggle MAP** | Fine-tuned Qwen and Gemma (LoRA/PEFT) to classify student math misconceptions | 0.945 MAP@3 |
 
 ### Tech stack
 
 **Languages and ML:** Python · SQL · PyTorch · Hugging Face Transformers · scikit-learn · XGBoost · Pandas · NumPy
 
-**LLMs and retrieval:** LangChain · RAG · LLM Agents · Tool Calling · LoRA/PEFT · FAISS · Qdrant · BM25 · Hybrid Search
+**LLMs and retrieval:** LangChain · RAG · LLM Agents · Tool Calling · LoRA/QLoRA/PEFT · vLLM · FAISS · Qdrant · BM25 · Hybrid Search
 
-**Cloud and apps:** Google Cloud · Vertex AI · Streamlit · Async and Streaming Pipelines
+**Evaluation:** held-out A/B testing · paired statistics · agent trace analysis · benchmark design
+
+**Cloud and apps:** Google Cloud · Vertex AI · Kaggle · GitHub Actions · Streamlit · Async and Streaming Pipelines
 
 ### Get in touch
 
