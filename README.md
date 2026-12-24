@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" alt="Venkat Marneni: AI/ML Engineer building LLM systems you can trust" width="100%">
+  <img src="banner.png" alt="Venkat Marneni: training and evaluating LLM agents that actually finish the job. Shipped: SWE-agent SFT, held-out A/B evals, RAG, agents, voice AI. Now: Gemma 3 from scratch, agent honesty benchmark, failure-mode analysis. Next: RL post-training, reward design, agentic search." width="100%">
 </p>
 
 ## Hi, I'm Venkat 👋
