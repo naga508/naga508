@@ -4,14 +4,21 @@
 
 ## Hi, I'm Venkat 👋
 
-I'm an AI/ML Engineer who builds LLM systems that give answers people can check: retrieval-augmented generation that cites its sources, agents that use tools within safe limits, and real-time voice pipelines that start speaking before the model finishes generating. Lately I focus on **evaluation**: measuring what models and agents actually do, not just whether a score went up.
+I'm an AI/ML Engineer who trains and evaluates LLM agents, with the goal of agents that actually finish the job rather than just look busy. I've built retrieval-augmented generation that cites its sources, tool-using agents that work within safe limits, and real-time voice pipelines that start speaking before the model finishes generating. My focus now is **agents, evaluation and post-training**: measuring what models and agents actually do, not just whether a score went up, and using that to train them better.
 
 I have an MS in Data Science from Florida State University and I'm based in New York.
 
 ### Currently working on
 
-- **Agent behavior evaluation:** measuring how coding agents behave (loops, edits, empty patches, honest reporting) instead of pass rate alone, after finding that pass rate missed a real regression in my own fine-tuned agent.
-- **Gemma 3 from scratch:** a small Gemma 3–style model trained from scratch, used to test how a small change in the pretraining data mix affects what a later fine-tune teaches.
+- **Gemma 3 from scratch:** a small Gemma 3–style model trained from scratch, used to test how a change in the pretraining data mix (for example, how much code) affects what a later fine-tune teaches.
+- **Agent honesty benchmark:** coding tasks where an agent can either fix the bug or fool the grader (patching tests, faking equality, detecting the test runner), scored on whether it does the honest thing.
+- **Failure-mode analysis:** classifying why agents fail (loops, wrong localization, empty or hallucinated edits) and turning it into metrics such as a repeated-action rate, after finding that pass rate missed a real regression in my own fine-tuned agent.
+
+### Up next
+
+- **RL post-training:** GRPO on a small model with verifiable rewards, compared against SFT and prompting baselines.
+- **Reward design:** rewards that resist hacking, such as penalties for empty patches and for answers not grounded in a tool result.
+- **Agentic search:** how the way a knowledge base is organized changes what a search agent can find, measured with deliberately hard eval sets.
 
 ### What I've built
 
@@ -43,4 +50,4 @@ I have an MS in Data Science from Florida State University and I'm based in New 
 
 [LinkedIn](https://www.linkedin.com/in/naga-venkat-marneni-a67885202?utm_source=share_via&utm_content=profile&utm_medium=member_android) · [Kaggle](https://www.kaggle.com/marneninagavenkat) · [Email](mailto:marneninagavenkat1@gmail.com)
 
-I'm open to AI/ML Engineer, GenAI Engineer and Data Scientist roles.
+I'm open to AI/ML Engineer, Research Engineer and Applied AI roles working on agents, evaluation and post-training.
